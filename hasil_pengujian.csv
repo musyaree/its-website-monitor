@@ -29699,3 +29699,6 @@ timestamp,url,status_code,total_bytes,elapsed_time,ping_ms,download_Mbps,upload_
 2026-12-22 02:22:52 WIB,https://portal.its.ac.id,200,2906,1.506,62.73,1145.09,358.74
 2026-12-22 02:22:52 WIB,https://classroom.its.ac.id,200,94715,1.784,62.73,1145.09,358.74
 2026-12-22 02:22:52 WIB,https://presensi.its.ac.id,0,0,0,62.73,1145.09,358.74
+2026-12-22 08:43:06 WIB,https://portal.its.ac.id,200,2906,1.677,1800000.0,829.8,114.36
+2026-12-22 08:43:06 WIB,https://classroom.its.ac.id,200,94715,1.98,1800000.0,829.8,114.36
+2026-12-22 08:43:06 WIB,https://presensi.its.ac.id,0,0,0,1800000.0,829.8,114.36
